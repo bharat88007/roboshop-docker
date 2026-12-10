@@ -1,4 +1,4 @@
-FROM Node:24.23.0
+FROM node:24.23.0
 # create /app directory and move inside /app
 EXPOSE 8080
 WORKDIR /app
@@ -6,4 +6,4 @@ COPY package.json ./
 COPY .*js ./
 RUN npm install
 ENV MONOGODB_URL="mongodb://mongodb.27017/catalogue"
-CMD ["Node", "server.js"]
+CMD ["node", "server.js"]
